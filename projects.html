@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects - V</title>
+    <!-- import the webpage's stylesheet -->
+    <link rel="stylesheet" href="/style.css" />
+    <!-- import the webpage's javascript file -->
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <div class="grid">
+      <header>
+        <a href="/">V</a>
+        <nav>
+          <div><a href="about.html">About</a></div>
+          <div class="active"><a href="projects.html" id="active">Projects</a></div>
+          <div><a href="#form_contact">Contact</a></div>
+          <div><a href="/pages/blog/blog.html">Blog</a></div>
+        </nav>
+      </header>
+      <main>
+        <h1 class="center">
+          <u>Some of my Projects</u>
+        </h1>
+        <!-- needs better solution of aligning items -->
+        <div class="center">
+        <a class="card" href="https://givemeuser.glitch.me/" target="_blank">
+          <div class="project">
+            <h3>Random User Data API</h3>
+            <img src="https://picsum.photos/id/1/1920" alt="project image" />
+            <p>API to get a random user as an object. This project is meant to learn APIs: creation and use. Created using Vanilla Node.js</p>
+          </div>
+        </a>
+          <a class="card" href="https://fallacious-bolder-page.glitch.me" target="_blank">
+          <div class="project">
+            <h3>Password generator</h3>
+            <img src="https://picsum.photos/id/1073/1920" alt="project image" />
+            <p>This projects purpose is to manipulate the DOM element of a website, to modify, then generate passwords based on user input. It gives the User a suggestion with the provided word.</p>
+          </div>
+        </a>
+          <a class="card" href="https://liberating-linen-bit.glitch.me" target="_blank">
+          <div class="project">
+            <h3>Silly Mower</h3>
+            <img src="https://picsum.photos/id/542/1920" alt="project image" />
+            <p>This is a proof of concept: creating a "Game" in web technology. Game: You've lost control of your mower, now it's pushing you to the Limit! </p>
+          </div>
+        </a>
+        <a class="card" href="https://healthy-enchanted-network.glitch.me" target="_blank">
+          <div class="project">
+            <h3>Project name</h3>
+            <img src="https://image.shutterstock.com/image-vector/lottery-balls-3d-vector-bingo-600w-1851143257.jpg" alt="project image" />
+            <p>Small project to generate lottery numbers from 1 to 49.</p>
+          </div>
+        </a>
+        <a class="card" href="#" style="display:none">
+          <div class="project">
+            <h3>Project name</h3>
+            <img src="https://picsum.photos/1920" alt="project image" />
+            <p>Project description</p>
+          </div>
+        </a>
+        </div>
+      </main>
+    </div>
+    <footer>
+      <div>
+        <form
+          id="form_contact"
+          action="https://formsubmit.co/email2vik@altmails.com"
+          method="POST">
+          <label for="name">Name</label><br />
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="John Johnson"
+            required
+          /><br />
+          <label for="email">Email</label><br />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="your@email.com"
+            required
+          /><br />
+          <input
+            type="hidden"
+            name="_next"
+            value="https://zealous-silver-spur.glitch.me/"
+          />
+
+          <label for="message">Message</label><br />
+          <textarea
+            id="message"
+            name="message"
+            placeholder="text goes here"
+            maxlength="512"
+            form="form_contact"
+            required
+          ></textarea
+          ><br />
+
+          <input class="button" type="submit" value="Submit" />
+        </form>
+      </div>
+    </footer>
+  </body>
+</html>

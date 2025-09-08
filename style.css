@@ -1,0 +1,249 @@
+/* CSS files add styling rules to your content */
+
+:root {
+  --primary-color: linear-gradient(
+    180deg,
+    rgba(0, 0, 50, 1) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+  --secondary-color: #f7f7f7;
+  --complimentary-color: #eeeeee;
+  --complimentary2-color: #d8dce4;
+}
+* {
+  font-family: Candara, Georgia, Verdana, sans-serif;
+  line-height: 1.5;
+  letter-spacing: 0.1rem;
+}
+html {
+  opacity: 0;
+  animation: anim-opacity 1s ease-in-out forwards;
+  max-width: 100vw;
+  min-height: 100vh;
+  scroll-behavior: smooth;
+}
+body {
+  color: var(--complimentary2-color);
+  font-family: helvetica, arial, sans-serif;
+  margin: 0;
+  min-height: 100%;
+  max-width: 100%;
+}
+h1,
+h2,
+h3 {
+  font-style: italic;
+  color: rgb(221,221,221);
+  //text-shadow: 1px 1px 1px black;
+}
+main p {
+  color: var(--complimentary-color);
+  //text-shadow: 0px 0px 1px grey;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: repeat(2, auto);
+  grid-gap: 1rem;
+  min-height: 100vh;
+  padding: 2em;
+  background: var(--primary-color);
+}
+header {
+  grid-column: 1/4;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  align-self: center;
+  
+  padding: 2rem 0;
+}
+header a {
+  text-decoration: none;
+  color: rgb(161, 161, 161);
+}
+header > a{
+  font-size: 4em;
+}
+header a:hover,
+header nav div.active{
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 1px 1px 0.5rem rgba(255, 155, 180, 0.3);
+}
+header a:focus {
+  color: rgb(221,221,221);
+}
+header div.active a, 
+header nav div.active a, 
+.active{
+  color: rgb(221,221,221);
+}
+nav {
+  //font-size: 1.5rem;
+  grid-column: 2;
+  grid-row: 2;
+  display: flex;
+  justify-self: center;
+  justify-content: center;
+}
+nav div{
+  margin: 1.2rem 0.25rem 0rem 0.25rem;
+  padding: 0.1rem 0.25rem 0.1rem 0.25rem;
+  border-bottom: 1px solid grey;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 1px 1px 0.5rem rgba(255, 155, 180, 0.1);
+}
+.nav_wrapper {
+  display: flex;
+  justify-content: center;
+  width: max-content;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+nav .nav_wrapper a,
+nav .nav_wrapper div {
+  text-decoration: none;
+  color: rgb(161, 161, 161);
+  padding: 2px .25rem;
+  text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.25);
+  transition: all 0.25s 0s ease-in-out;
+  animation: bop-in 0.25s ease-out;
+}
+nav .nav_wrapper a:hover,
+nav .nav_wrapper a:focus,
+nav .nav_wrapper div:hover {
+  color: var(--secondary-color);
+  //text-shadow: 1px 1px 5px rgba(110, 110, 110, 0.25);
+  background: pink;
+  //animation: bop-out 0.25s ease-out forwards;
+}
+main {
+  grid-column: 1/4;
+  grid-row: 2/3;
+  text-align: left;
+  align-self: center;
+  padding: 0.5em;
+}
+main a{
+  text-decoration: none;
+}
+footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  background: linear-gradient(
+    0deg,
+    rgba(0, 0, 50, 1) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+  text-shadow: none;
+}
+footer > div {
+  margin: 0.5rem;
+}
+footer > div form > input,
+footer > div form > textarea {
+  min-width: 50%;
+  margin-bottom: 0.5rem;
+  padding: 4px;
+  color: lightgrey;
+  border: none;
+  border-bottom: 1px solid grey;
+  border-radius: 2px;
+  resize: vertical;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 1px 1px 0.5rem rgba(255, 155, 180, 0.1);
+}
+.button {
+  padding: 1rem 2rem 1rem 2rem;
+  min-height: 2rem;
+  min-width: 2rem;
+  color: grey;
+  font-size: 1.1em;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.5rem;
+  text-shadow: 1px 1px 1px black;
+  box-shadow: 1px 1px 0.5rem rgba(255, 155, 180, 0.1);
+}
+.button:hover,
+.button:focus {
+  text-shadow: none;
+  border: inset 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 1px 1px 0.5rem rgba(255, 155, 180, 0.2);
+}
+
+.card{
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 1px 1px 0.5rem rgba(255, 155, 180, 0.3);
+  border-radius: 0.2rem;
+  max-width: 50%;
+  margin: 1rem;
+  text-decoration: none;
+  filter: grayscale(66%);
+  transition: all 0.4s ease-in-out;
+}
+
+.card:hover, .card:focus{
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 0.4rem;
+  filter: grayscale(0%);
+  transform: scale(1.02);
+}
+
+.center{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.project{
+  padding: 1rem;
+  
+  aspect-ratio: 1 / 1;
+}
+
+.project img{
+  border: 1px solid rgba(238,238,238,0.66);
+  border-radius: 0.2rem;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+
+
+@keyframes anim-opacity {
+  from {
+    background-color: black;
+    filter: blur(10rem);
+    opacity: 0;
+    //transform: translateY(100%);
+  }
+  to {
+    background-color: black;
+    filter: blur(0);
+    opacity: 1;
+    //transform: translateY(0);
+  }
+}
+
+@keyframes bop-in {
+  0% {
+    transform: scale(0.99);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes bop-out {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(0.99);
+  }
+}

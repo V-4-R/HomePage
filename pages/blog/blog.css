@@ -1,0 +1,19 @@
+hr{
+  margin-bottom: 1rem;
+}
+.bContent{
+  padding: 2rem;
+  background: linear-gradient(170deg, #00000069 0%, #0000ff0f 100%);
+	border-radius: 0.2rem;
+  box-shadow: inset 8rem 8rem 8rem 0.1rem rgba(255, 155, 180, 0.1);
+}
+.bContent article{
+  padding: 0rem;
+}
+.bTitle h3, .bTitle p{
+  display: inline;
+}
+.bTitle{
+  display: flex;
+  justify-content: space-between;
+}

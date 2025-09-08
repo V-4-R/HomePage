@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About - V</title>
+    <!-- import the webpage's stylesheet -->
+    <link rel="stylesheet" href="../../style.css" />
+    <link rel="stylesheet" href="blog.css" />
+    <!-- import the webpage's javascript file -->
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="grid">
+      <header>
+        <a href="/">V</a>
+      <nav>
+        
+          <div><a href="../../about.html">About</a></div>
+          <div><a href="../../projects.html" class="">Projects</a></div>
+          <div><a href="#form_contact" class="">Contact</a></div>
+          <div class="active"><a href="/pages/blog/blog.html" class="">Blog</a></div>
+        
+      </nav>
+      </header>
+      <main>
+        <div id="blogContent">
+          <div class="bContent">
+            <span class="bTitle">
+              <h3>
+                First Ever Blog Post
+              </h3>
+              <p>recently</p>
+            </span>
+            <hr>
+            <article>
+              
+              
+              
+              this is the content of the blog, which I am going to fill in. Well, sometime later I will change this but fundamentally it is going to work just as you see it now...
+            </article>
+          </div>
+        </div>
+      </main>
+    </div>
+    <footer>
+      <div>
+        
+      <form
+        id="form_contact"
+        action="https://formsubmit.co/email2vik@altmails.com"
+        method="POST"
+      >
+        <label for="name">Name</label><br />
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="John Johnson"
+          required
+        /><br />
+        <label for="email">Email</label><br />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="your@email.com"
+          required
+        /><br />
+        <input
+          type="hidden"
+          name="_next"
+          value="https://zealous-silver-spur.glitch.me/"
+        />
+
+        <label for="message">Message</label><br />
+        <textarea
+          id="message"
+          name="message"
+          placeholder="text goes here"
+          maxlength="512"
+          form="form_contact"
+          required
+        ></textarea
+        ><br />
+
+        <input class="button" type="submit" value="Submit" />
+      </form>
+      </div>
+    </footer>
+  </body>
+</html>
